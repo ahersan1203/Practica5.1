@@ -4,7 +4,7 @@ on: #(2)
   push:
    branches:
       - main
-      - feat-nuevoanimal
+      - feat-animal
   pull_request:
     branches:
       - main
